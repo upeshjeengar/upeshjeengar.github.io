@@ -1,4 +1,27 @@
 User-agent: *
+Disallow: /admin
+Allow: /
+
+# Search crawlers
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Bingbot
+Disallow: /admin
+Allow: /
+
+# User-requested fetches
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+Disallow: /admin
+Allow: /
+
+# AI training and other generative AI uses
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Disallow: /admin
 Allow: /
 
 Sitemap: https://upeshjeengar.github.io/sitemap.xml
