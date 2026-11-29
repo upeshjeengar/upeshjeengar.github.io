@@ -5,6 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ML System Design Series - Part 7: Why ML Systems Fail in Production</title>
   <meta name="description" content="A practical guide to ML failures in production: natural labels, delayed feedback, train-serving skew, edge cases, degenerate feedback loops, distribution shifts, drift detection, and model adaptation." />
+  <link rel="canonical" href="https://upeshjeengar.github.io/blogs/ml-system-design-part-7.html" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "mainEntityOfPage": "https://upeshjeengar.github.io/blogs/ml-system-design-part-7.html",
+      "headline": "A model can keep running while its usefulness disappears.",
+      "description": "A practical guide to ML failures in production: natural labels, delayed feedback, train-serving skew, edge cases, degenerate feedback loops, distribution shifts, drift detection, and model adaptation.",
+      "datePublished": "2026-09-05",
+      "author": {
+        "@type": "Person",
+        "@id": "https://upeshjeengar.github.io/#upesh-jeengar",
+        "name": "Upesh Jeengar",
+        "url": "https://upeshjeengar.github.io/"
+      }
+    }
+  </script>
   <link rel="stylesheet" href="style.css?v=7" />
 </head>
 <body>
@@ -32,6 +49,7 @@
         <h1>A model can keep running while its usefulness disappears.</h1>
         <p class="hero-lede">Production ML systems often fail silently. Data changes, labels arrive late, rare cases become costly, and model decisions influence the feedback used for future training. Reliability begins with understanding these failure modes.</p>
         <div class="meta-row" aria-label="Article metadata">
+          <span class="meta-chip">By <a href="../">Upesh Jeengar</a> &middot; <time datetime="2026-09-05">Sep 5, 2026</time></span>
           <span class="meta-chip">20-24 min read</span>
           <span class="meta-chip">Production reliability guide</span>
           <span class="meta-chip">Based on Chapter 7 notes</span>
